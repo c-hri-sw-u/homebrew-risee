@@ -1,6 +1,6 @@
 cask "risee" do
-  version "1.0.0"
-  sha256 "90ecf663a8e64202c8ba09109484b06861012e1fa798cbb8eceef90b55344c3a"
+  version "1.0.1"
+  sha256 "54cb08928da42de7644dff3b94354b528ae792e33ec915d24938b36d0e07fd8c"
 
   url "https://github.com/c-hri-sw-u/Risee/releases/download/v#{version}/Risee-#{version}.dmg"
   name "Risee"
